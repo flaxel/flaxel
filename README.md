@@ -5,7 +5,6 @@ I'm Falk, a Senior Fullstack Engineer. Currently, I work for a nice company and 
 #### Talking about Personal Stuffs
 
 - 🔭 I’m currently working on something cool. :laughing:
-- 🌱 I’m currently learning [Kotlin][kotlin].
 - 👯 I love to meet new people!
 - 💬 Ask me about anything and I'm happy to help.
 - ⚡ Fun fact: I did an early study.
@@ -44,4 +43,3 @@ I'm Falk, a Senior Fullstack Engineer. Currently, I work for a nice company and 
 [gitlab]: https://gitlab.com/flaxel
 [github]: https://github.com/flaxel
 [linkedin]: https://www.linkedin.com/in/falk-p-b457211a0/
-[kotlin]: https://kotlinlang.org/
